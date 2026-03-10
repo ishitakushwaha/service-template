@@ -17,7 +17,7 @@ This is intentionally thin on business logic. The goal is to demonstrate the eng
 
 ```bash
 # Clone and run
-git clone <your-repo-url>
+git clone git@github.com:ishitakushwaha/service-template.git
 cd service-template
 
 # Run with the 'local' profile for human-readable console logs
